@@ -1,0 +1,5 @@
+1) To create new virtual enviroment
+# conda create -p "enviroment_name" python=="version"
+
+2) To activate that enviroment
+# conda activate "enviroment_name"/
